@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three designs, light version</title><style>html,body{margin:0;background:#202020;color:#eee;font:16px "Segoe UI",Arial,sans-serif;}
+.hint{position:fixed;left:12px;bottom:10px;font-size:13px;opacity:.75;z-index:5;pointer-events:none}
+.single{display:flex;justify-content:center;align-items:flex-start;}
+.single img{display:block;width:auto;max-width:min(100vw,1920px);max-height:100vh;cursor:zoom-in}
+body.actual .single img{max-width:none;max-height:none;width:1920px;cursor:zoom-out}
+.row{display:flex;gap:12px;padding:44px 12px 12px;box-sizing:border-box;height:100vh}
+.cell{flex:1;display:flex;flex-direction:column;align-items:center;min-width:0}
+.cell h2{margin:0 0 8px;font-size:18px;font-weight:600}
+.cell img{width:100%;height:auto;max-height:calc(100vh - 100px);object-fit:contain;cursor:zoom-in}
+.ov{display:none;position:fixed;inset:0;background:#202020;overflow:auto;z-index:10;cursor:zoom-out}
+.ov.on{display:block}
+.ov img{display:block;width:1920px}
+.ov .lab{position:fixed;top:8px;left:12px;background:#000a;padding:4px 10px;border-radius:4px}</style></head><body>
+<div class="row"><div class="cell"><h2>Design 1</h2><img src="../img/w6.png" alt="Design 1" onclick="show(1)"></div><div class="cell"><h2>Design 2</h2><img src="../img/z4.png" alt="Design 2" onclick="show(2)"></div><div class="cell"><h2>Design 3</h2><img src="../img/t2.png" alt="Design 3" onclick="show(3)"></div></div>
+<div class="ov" id="ov" onclick="this.classList.remove('on')"><div class="lab" id="lab"></div><img id="big" alt=""></div>
+<div class="hint">Click a design to see it at actual size. Click again to come back.</div>
+<script>
+var imgs=['../img/w6.png','../img/z4.png','../img/t2.png'];
+function show(n){document.getElementById('big').src=imgs[n-1];document.getElementById('lab').textContent='Design '+n;var o=document.getElementById('ov');o.classList.add('on');o.scrollTo(0,0);}
+</script></body></html>
