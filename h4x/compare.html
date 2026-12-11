@@ -11,10 +11,12 @@ body.actual .single{justify-content:flex-start}body.actual .single img{max-width
 .cell{flex:1;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
 .cell h2{margin:0 0 6px;font-size:15px;font-weight:600}
 .cell img{width:100%;height:auto;max-height:calc(100vh - 110px);object-fit:contain;object-position:left top;cursor:zoom-in}
+.cmp .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.cmp .help{position:static;max-width:330px;box-shadow:none;flex:0 0 auto}
 .ov{display:none;position:fixed;inset:0;background:#202020;overflow:auto;z-index:10;cursor:zoom-out}
 .ov.on{display:block}
 .ov img{display:block;width:1920px}
-.ov .lab{position:fixed;top:8px;left:12px;background:#000a;padding:4px 10px;border-radius:4px}</style></head><body>
+.ov .lab{position:fixed;top:8px;left:12px;background:#000a;padding:4px 10px;border-radius:4px}</style></head><body class="cmp">
 <div class="top"><span></span><div class="help"><b>Click a design to see it at actual size. Click again to go back.</b>Can't see the questions? Click the &#8599; arrows in the small box at the bottom right.</div></div>
 <div class="row"><div class="cell"><h2>Design 1</h2><img src="../img/m8.png" alt="Design 1" onclick="show(1)"></div><div class="cell"><h2>Design 2</h2><img src="../img/r5.png" alt="Design 2" onclick="show(2)"></div><div class="cell"><h2>Design 3</h2><img src="../img/k3.png" alt="Design 3" onclick="show(3)"></div></div>
 <div class="ov" id="ov" onclick="this.classList.remove('on')"><div class="lab" id="lab"></div><img id="big" alt=""></div>
