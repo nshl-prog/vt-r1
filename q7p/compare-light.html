@@ -1,6 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Three designs, light version</title><style>html,body{margin:0;background:#202020;color:#eee;font:16px "Segoe UI",Arial,sans-serif;}
-.top{padding:16px 24px 10px}
+.top{padding:16px 24px 10px;display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+.help{flex:0 0 auto;max-width:460px;background:#2e2e2e;border:1px solid #5a5a5a;border-radius:8px;padding:10px 16px;font-size:17px;line-height:1.4}
 .top p{margin:0 0 10px;font-size:18px;opacity:.85}
 .top h1{margin:0;font-size:26px;font-weight:600}
 .single{display:flex;justify-content:center;align-items:flex-start;padding:0 24px 24px}
@@ -14,7 +15,7 @@ body.actual .single{justify-content:flex-start}body.actual .single img{max-width
 .ov.on{display:block}
 .ov img{display:block;width:1920px}
 .ov .lab{position:fixed;top:8px;left:12px;background:#000a;padding:4px 10px;border-radius:4px}</style></head><body>
-<div class="top"><p>Click a design to see it at actual size. Click again to go back.</p></div>
+<div class="top"><p>Click a design to see it at actual size. Click again to go back.</p><div class="help">Can't see the questions or the Next button? Click the small UserTesting box at the bottom right of your screen, then click its &#8599; arrows to open it.</div></div>
 <div class="row"><div class="cell"><h2>Design 1</h2><img src="../img/t2.png" alt="Design 1" onclick="show(1)"></div><div class="cell"><h2>Design 2</h2><img src="../img/w6.png" alt="Design 2" onclick="show(2)"></div><div class="cell"><h2>Design 3</h2><img src="../img/z4.png" alt="Design 3" onclick="show(3)"></div></div>
 <div class="ov" id="ov" onclick="this.classList.remove('on')"><div class="lab" id="lab"></div><img id="big" alt=""></div>
 <script>
