@@ -1,11 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Design 3</title><style>html,body{margin:0;background:#202020;color:#eee;font:16px "Segoe UI",Arial,sans-serif;}
-.top{padding:10px 16px 8px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.help{flex:0 0 auto;max-width:330px;background:#f2f2f2;color:#222;border:1px solid #ccc;border-radius:6px;padding:7px 11px;font-size:12px;line-height:1.4}
+.top{padding:10px 16px 8px;min-height:20px}
+.help{position:absolute;top:8px;right:16px;z-index:5;max-width:420px;box-shadow:0 2px 8px #0006;background:#f2f2f2;color:#222;border:1px solid #ccc;border-radius:6px;padding:7px 11px;font-size:12px;line-height:1.4}
 .help b{display:block;margin-bottom:2px}
 .top h1{margin:0;font-size:15px;font-weight:600}
 .single{display:flex;justify-content:flex-start;align-items:flex-start;padding:0 16px 16px}
-.single img{display:block;width:auto;max-width:min(calc(100vw - 32px),1920px);max-height:calc(100vh - 80px);cursor:zoom-in}
+.single img{display:block;width:auto;max-width:min(calc(100vw - 32px),1920px);max-height:calc(100vh - 56px);cursor:zoom-in}
 body.actual .single{justify-content:flex-start}body.actual .single img{max-width:none;max-height:none;width:1920px;cursor:zoom-out}
 .row{display:flex;gap:16px;padding:0 16px 16px;box-sizing:border-box}
 .cell{flex:1;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
